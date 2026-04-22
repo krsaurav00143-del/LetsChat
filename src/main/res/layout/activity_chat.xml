@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_chat">
+
+    <!-- 🔝 TOOLBAR -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#6A5ACD"
+        android:title="LetsChat"
+        android:titleTextColor="@android:color/white"/>
+
+    <!-- 💬 CHAT LIST -->
+    <ListView
+        android:id="@+id/chatList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp"
+        android:padding="10dp"/>
+
+    <!-- ✏️ MESSAGE BOX -->
+    <EditText
+        android:id="@+id/messageBox"
+        android:hint="Type message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#80FFFFFF"
+        android:padding="10dp"/>
+
+    <!-- 📤 SEND BUTTON -->
+    <Button
+        android:id="@+id/sendBtn"
+        android:text="Send"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#6A5ACD"
+        android:textColor="@android:color/white"/>
+
+</LinearLayout>
